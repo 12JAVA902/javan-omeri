@@ -1,0 +1,7 @@
+{
+  "name": "Copy of KITT AI Interface",
+  "description": "An AI-powered conversational interface emulating the personality of KITT from Knight Rider. Engage in real-time voice conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

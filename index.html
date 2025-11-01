@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KITT AI Interface</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Orbitron', sans-serif;
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url('https://storage.googleapis.com/aai-web-samples/public/2008_shelby_gt500kr_no_text.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+      }
+      @keyframes pulse-slow {
+        50% { opacity: 0.7; transform: scale(0.95); }
+      }
+      @keyframes pulse-fast {
+        50% { opacity: 1; transform: scale(1.2); }
+      }
+      @keyframes ping-slow {
+        75%, 100% {
+          transform: scale(1.5);
+          opacity: 0;
+        }
+      }
+      @keyframes spin-slow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-reverse-medium {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes flare-speak {
+        0%, 100% { transform: scaleX(1) scaleY(1); opacity: 1; }
+        50% { transform: scaleX(1.1) scaleY(1.2); opacity: 0.8; }
+      }
+      @keyframes swirl-interior {
+        0%   { background-position: 10% 50%; }
+        50%  { background-position: 90% 50%; }
+        100% { background-position: 10% 50%; }
+      }
+      @keyframes scan-light {
+        0% { transform: translateX(-100%); }
+        50% { transform: translateX(300%); }
+        100% { transform: translateX(-100%); }
+      }
+      .animate-pulse-slow {
+        animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      .animate-pulse-fast {
+        animation: pulse-fast 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      .animate-ping-slow {
+        animation: ping-slow 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+      }
+      .animate-spin-slow {
+        animation: spin-slow 10s linear infinite;
+      }
+      .animate-spin-reverse-medium {
+        animation: spin-reverse-medium 8s linear infinite;
+      }
+      .animate-flare-speak {
+        animation: flare-speak 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      .animate-swirl-interior {
+        animation: swirl-interior 6s ease-in-out infinite;
+      }
+      .animate-scan-light {
+        animation: scan-light 4s linear infinite;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
